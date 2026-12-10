@@ -8,7 +8,7 @@ Shortest Python solution for the [Tiny LIS](https://make.fun/bounty/u-bryanphan-
 
 ## Solution
 
-Patience sorting, O(N log N): keep `a`, the smallest possible tail of an increasing subsequence of each length. For each number `x`, `bisect_left` finds where `x` replaces a tail (strictly increasing, so equal values replace, never extend). The answer is `len(a)`. `main.py` is **249 bytes**.
+Patience sorting, O(N log N): keep `a`, the smallest possible tail of an increasing subsequence of each length. For each number `x`, `bisect_left` finds where `x` replaces a tail (strictly increasing, so equal values replace, never extend). The answer is `len(a)`. `main.py` is **237 bytes**.
 
 ## Run
 
